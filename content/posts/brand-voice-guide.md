@@ -1,0 +1,122 @@
+---
+title: Brand Voice: How to Sound Like One Company Everywhere
+description: Brand voice is the consistent way you speak. Here is how to define tone, words to use, and words to avoid across ads, site, and support.
+date: 2026-08-03
+pillar: dtc
+slug: brand-voice-guide
+---
+
+A brand voice guide defines how the company speaks: tone, words to use, and words to avoid. It helps ads, the site, email, and support sound like one company. Voice is useful when writers can apply it without a meeting.
+
+This page is a working guide for a direct-to-consumer brand. It stays close to the decisions that change cost, conversion, and retention.
+
+## What brand voice means in practice
+
+The people this work is for are writers, support, and anyone who publishes in the company's name. If that buyer is missing from the brief, the campaign will attract whoever is easiest to reach.
+
+Brand Voice needs a finish line. The finish line is a result you can explain: a sale, a qualified meeting, a repeat order, or a clear reason the test should stop.
+
+## Who should own it
+
+One person should own the number. Other people can write, design, buy media, or follow up. The owner checks whether the work happened, whether tracking is intact, and whether the result is good enough to continue.
+
+For a direct-to-consumer brand, ownership often sits with the founder at the start and moves to a specialist once the motion repeats. Define the process, run it for a few cycles, then hire against the bottleneck you can now name.
+
+## The work, in order
+
+The order matters. Audience before creative. Offer before scale. Tracking before spend. Follow-up before more traffic.
+
+## Step 1: Describe the voice in plain terms
+
+Use a few traits with examples.
+
+Examples make voice usable.
+
+## Step 2: Collect phrases that sound like the brand
+
+Keep real lines that worked.
+
+Examples beat adjectives.
+
+## Step 3: List words to avoid
+
+Banned jargon and overclaims keep the voice consistent.
+
+Avoid lists prevent drift.
+
+## Step 4: Apply the guide to support and sales
+
+Voice is not only for campaigns.
+
+Customers hear voice in support too.
+
+## Step 5: Review a sample each month
+
+Read recent emails and posts against the guide.
+
+Review keeps the guide alive.
+
+## How to judge the result
+
+Use a small set of numbers and look at them together.
+
+- **Guide usage.** Whether writers open the guide.
+- **Consistency across channels.** Whether surfaces sound related.
+- **Support tone issues.** Whether complaints cite tone.
+- **Revision cycles.** Whether clearer voice reduces rewrites.
+
+Review these on a fixed day. Write the result in one paragraph: what you expected, what happened, and what you will change.
+
+Compare new customers with returning customers when the topic touches acquisition. A program that buys first orders from people who never return can look efficient for a month and expensive by the quarter.
+
+## A practical example
+
+A team wrote four voice traits with before-and-after lines, added an avoid list, and reviewed five customer emails each month. New writers needed fewer rewrites, and support replies sounded closer to the site.
+
+The useful part of the example is the sequence. The team named the buyer, changed one thing, checked the result, and only then increased effort.
+
+## Mistakes that show up often
+
+- **Abstract adjectives only.** Friendly and bold do not tell a writer what to do.
+- **A guide nobody can find.** Unused guides do not change writing.
+- **Voice that the product cannot support.** A playful voice on a serious failure feels wrong.
+- **Never updating examples.** Old examples stop matching the brand.
+
+Put these on the review agenda. A mistake caught early is a revision. A mistake caught after a full quarter is a budget problem.
+
+## A checklist you can use this week
+
+- Write the buyer and the disqualifier in one sentence each.
+- Write the next action you want that buyer to take.
+- Confirm the offer matches that action and the stage of awareness.
+- Test the page, form, or checkout on a phone.
+- Confirm the conversion event fires once, and only once.
+- Name the owner and the weekly review.
+- Set the spend or effort limit for the first test.
+- Tell sales, support, or fulfillment what is about to arrive.
+- Save the creative, the audience, and the date in one log.
+- After the test, write keep, change, or stop.
+
+After the cycle, answer four questions in writing. What did we try? What happened to cost and quality? What will we keep? What will we stop?
+
+## What to do after the first cycle
+
+If the result is acceptable and the buyers look like the customers you want, repeat the cycle with one improvement. Improve the weakest step. If the audience is right and the page is weak, fix the page. If the page converts and the audience is wrong, fix the audience.
+
+If the result is poor, find the leak before adding a second channel. Poor results usually come from the wrong buyer, a vague offer, a broken handoff, or tracking that counted the wrong action.
+
+If the result is good but cannot grow, name the capacity limit. The audience may be small, the creative may tire quickly, or fulfillment may not keep up.
+
+## How this fits the rest of the system
+
+Brand Voice should connect to the rest of marketing. The message on the ad, the page, the email, and the sales conversation should describe the same outcome. When those surfaces disagree, buyers hesitate.
+
+Keep a shared note of claims you are willing to make. Claims need proof you can show. If the proof is a customer result, get permission before you publish the name. If the proof is a policy, make sure operations can keep the promise.
+
+Know the acceptable cost of the result before you scale. For acquisition, that cost has to fit lifetime value and payback. For retention work, that cost has to fit the margin you protect by keeping the customer.
+
+## Closing
+
+Brand Voice is useful when it changes a buyer decision and leaves a record the team can reuse. Define the buyer, do the steps in order, measure the result, and write the next change.
+
+If you want help fitting brand voice into a demand system that protects margin or builds pipeline, [book a 30-minute call](/#dtc). Bring the current number and the place where buyers stall.

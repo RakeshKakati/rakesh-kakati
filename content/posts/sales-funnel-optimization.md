@@ -140,3 +140,14 @@ Track repeat purchase rate. Under 20% means retention is weak.
 Funnel optimization is not sexy, but it is the highest-ROI marketing activity. A 20% improvement in conversion = 20% more revenue with zero extra traffic.
 
 Need help optimizing your funnel? [Start here](/#dtc).
+
+## How to run a funnel review
+
+Pick one funnel and write the stages with last month's counts. Visitors, product views, add to cart, checkout started, and purchase is enough for a store. For a B2B funnel, use visits, qualified inquiries, meetings, proposals, and closed deals. The stage with the largest drop is the first place to work.
+
+Watch the same funnel on mobile and desktop. A funnel that converts on desktop and fails on a phone is a mobile problem, not a traffic problem. Check load time, form fields, and whether the main button is easy to tap.
+
+Do not optimize every stage in the same week. Change the weakest stage, keep the others stable, and compare the next two weeks with the previous two. A small lift at the weakest stage usually beats a broad redesign.
+
+After the first-stage fix, look at the customers who converted. If they refund, churn, or never return, the funnel found the wrong buyer or set the wrong expectation. Funnel work includes the quality of the customer who comes out the other end.
+

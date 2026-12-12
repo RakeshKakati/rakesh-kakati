@@ -195,3 +195,14 @@ Track this monthly. Reallocate based on results.
 Marketing budget planning is not guessing. It is math: revenue target ÷ LTV = customers needed × CAC = marketing budget.
 
 Need help allocating your marketing budget? [Start here](/#b2b).
+
+## How to adjust the budget during the month
+
+A budget is a plan, not a lock. Review spend and result every week. If a channel is inside the acceptable cost and the customers are a good fit, it can receive more of the remaining budget. If a channel is outside the acceptable cost after a fair test, pause it and move the money.
+
+Keep a small reserve for tests. A budget that is fully committed to existing channels cannot learn. The reserve should be large enough to produce a decision and small enough that a failed test does not break the month.
+
+Separate fixed costs from variable spend. Tools, salaries, and retainers do not scale the same way ads do. A budget review that ignores fixed costs will overstate how much of the marketing number is available for campaigns.
+
+At the end of the month, write what was spent, what it produced, and what will change next month. That note is the budget plan for the following month. Without it, the next budget is a copy of the last one, including the parts that did not work.
+

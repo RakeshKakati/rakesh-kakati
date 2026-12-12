@@ -5,7 +5,7 @@ import { formatDate, getAllPosts } from "@/lib/posts";
 export const metadata: Metadata = {
   title: "Writing",
   description:
-    "D2C revenue notes for Shopify stores: conversion, product pages, AOV, checkout, and the leaks that hide 40–60% of potential revenue.",
+    "D2C and B2B marketing notes on acquisition, conversion, pipeline, and the numbers that show whether growth is paying for itself.",
 };
 
 export default function BlogPage() {
@@ -18,16 +18,16 @@ export default function BlogPage() {
         Shopify revenue, then the demand system.
       </h1>
       <p className="mt-5 text-lg leading-relaxed text-muted">
-        The D2C pillar is live. B2B posts — one channel before a second, hiring
-        after the motion repeats, earning the meeting — are next. Every piece
-        ends on the same 30-minute call.
+        D2C notes on conversion, acquisition, and repeat purchase, and B2B notes
+        on pipeline, positioning, and the handoff to sales. Every piece ends on
+        the same 30-minute call.
       </p>
       <ul className="mt-12 divide-y divide-line border-y border-line">
         {posts.map((post) => (
           <li key={post.slug}>
             <Link href={`/blog/${post.slug}`} className="block py-6 hover:text-accent">
               <p className="text-xs uppercase tracking-[0.18em] text-muted">
-                {formatDate(post.date)} · D2C
+                {formatDate(post.date)} · {post.pillar === "b2b" ? "B2B" : "D2C"}
               </p>
               <h2 className="mt-2 font-serif text-3xl leading-snug text-foreground">
                 {post.title}
