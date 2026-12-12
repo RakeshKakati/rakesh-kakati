@@ -140,3 +140,22 @@ Identify the biggest leak. Fix that first.
 Marketing analytics is not busywork. It is how you know what works, what does not, and where to invest.
 
 Need help building a system that tracks what matters? [Start here](/#b2b).
+
+## How to make analytics usable
+
+Start with the decisions the team makes every week: where to spend, which page to fix, and which leads sales should call. Build the report around those decisions. A report that cannot change a decision is a archive.
+
+Name conversions before you trust a dashboard. A purchase, a qualified inquiry, and a newsletter signup are different events. If they are mixed into one conversion, channel reports will flatter the wrong work.
+
+Reconcile analytics with the order system or the CRM. If analytics says 100 purchases and the store recorded 80, find the gap before you scale a campaign. Duplicate tags, missing tags, and test orders are common causes.
+
+Review trends, not single days. A one-day spike can be a campaign, a tracking bug, or a seasonal effect. Compare the same weekday, the same channel, and the same conversion definition. Write the finding in one paragraph so the next review starts from a record.
+
+## What a weekly analytics review should include
+
+Open with spend, conversions, and cost per conversion for each active channel. Then check whether tracking still matches the order system or the CRM. Then look at the landing pages that received the most paid traffic and see whether conversion moved.
+
+If a number changed sharply, check for a tracking change before you change the campaign. A broken tag can look like a performance collapse. A duplicate tag can look like a sudden win.
+
+Close the review with one action. Fix the page, move budget, or leave the campaign alone. A review that ends without an action becomes a status meeting. Analytics earns its place when it changes the next week's work.
+

@@ -191,3 +191,14 @@ Marketing ROI is the only metric that matters. Impressions are nice. Revenue is 
 Track ROI by channel. Optimize or cut low-ROI channels. Scale high-ROI channels. That is how you grow profitably.
 
 Need help measuring and improving your marketing ROI? [Start here](/#b2b).
+
+## How to review ROI without fooling yourself
+
+Use the same cost definition every month. If one month includes salaries and the next month includes only ad spend, the ROI trend is meaningless. Write the cost definition next to the report.
+
+Separate new revenue from revenue that would likely have arrived anyway. Retargeting and branded search often claim sales from people who already intended to buy. A holdout, or at least a skeptical read, keeps ROI from rewarding channels that mostly harvest existing demand.
+
+Look at payback as well as ROI. A campaign can show a positive ROI over a year and still strain cash if the return arrives too slowly. For a cash-constrained business, payback is part of the ROI decision.
+
+When ROI is weak, diagnose before cutting the channel. Check tracking, the offer, the landing page, and customer quality. A channel with bad tracking looks unprofitable. A channel that buys customers who never return looks profitable for a month. ROI review should include both the cost and the quality of the result.
+

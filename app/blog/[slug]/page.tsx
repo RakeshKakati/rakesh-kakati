@@ -34,7 +34,7 @@ export default async function BlogPostPage({ params }: Props) {
           Writing
         </Link>
         <span className="mx-2">/</span>
-        {formatDate(post.date)} · D2C
+        {formatDate(post.date)} · {post.pillar === "b2b" ? "B2B" : "D2C"}
       </p>
       <h1 className="mt-4 font-serif text-4xl leading-tight sm:text-5xl">
         {post.title}

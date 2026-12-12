@@ -86,3 +86,14 @@ Review weekly. Not to micromanage, but to stay aligned. If they avoid calls or b
 A digital marketing agency should make your acquisition predictable, your CAC defensible, and your team less dependent on luck. If it feels like gambling, you hired the wrong partner.
 
 Need help finding the right motion? [Start here](/#b2b).
+
+## How to judge an agency after the first month
+
+The first month should produce a clear baseline: current acquisition cost, conversion rate, and the tracking gaps. If the agency cannot show those numbers, the later reports will be hard to trust.
+
+Ask for the work log. Which audiences were tested, which pages were changed, and what happened. A monthly slide of impressions is not a work log. The log is how you see whether the agency is learning or repeating the same campaign.
+
+Check ownership. You should know who runs the ads, who writes the creative, and who answers when tracking breaks. An agency relationship fails quietly when nobody on either side owns the number.
+
+Decide renewal on economics and communication. If cost and quality are moving in the right direction and the team can explain why, continue. If the reports are vague and the economics are worse, change the scope or change the partner. A long contract should not protect a channel that is not producing fit customers.
+

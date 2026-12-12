@@ -111,3 +111,22 @@ Your CAC depends on margins, LTV, and competitive landscape.
 CAC is your profitability compass. Track it, reduce it, and ensure LTV is 3–5× higher.
 
 Need help reducing CAC while scaling revenue? [Start here](/#dtc).
+
+## How to use CAC in a weekly review
+
+A CAC number is only useful if the team reviews it on a schedule. Pull spend, new customers, and channel source every week. Write the blended CAC and the CAC for each channel that spent money. If one channel is far above the others, check targeting, the landing page, and whether the customers from that channel come back.
+
+Separate new-customer CAC from blended CAC that includes repeat buyers. Repeat orders can make acquisition look cheaper than it is. The question for growth is what it costs to win a customer who has not bought before.
+
+Watch payback beside CAC. A higher CAC can be acceptable when the customer pays back quickly and buys again. A low CAC can still be a problem when those customers refund, churn, or need expensive support. Put CAC, payback, and repeat rate in the same review so nobody optimizes one number and damages the others.
+
+When CAC rises, change one input at a time. Tighten the audience, fix the page, or change the offer. If you change all three, you will not know which change helped. Record the week, the change, and the CAC that followed. After a few cycles the log shows which levers actually move acquisition cost for this business.
+
+## A simple CAC example across channels
+
+Suppose a store spends ₹1,00,000 in a month and wins 40 new customers. Blended CAC is ₹2,500. If ₹60,000 of that spend went to one channel that produced 15 customers, that channel's CAC is ₹4,000. The blended number looks acceptable. The channel number shows where the budget is expensive.
+
+Now check those 15 customers 60 days later. If only 3 buy again, the channel acquired expensive customers who did not return. The team can keep the channel only if margin and repeat rate still cover the ₹4,000. If another channel costs ₹2,000 and those customers repeat, that channel should get the next increase in budget.
+
+This is the practical use of CAC. It is a comparison tool and a limit. It tells you which channel earned the next rupee and whether the business can afford to keep buying customers at the current cost.
+
